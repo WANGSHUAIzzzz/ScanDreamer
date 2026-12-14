@@ -1,10 +1,10 @@
 # ScanDreamer
 
-Official repository for *ScanDreamer: A Map-Grounded World Model for Quadrotor Navigation*.
+Official repository for *ScanDreamer: A Map-Grounded World Model for Quadrotor Navigation* ([arXiv:2611.11605](https://arxiv.org/abs/2611.11605)).
 
-**Paper status:** Submitted to AICAP 2027; decision pending.
+**Paper:** Accepted at the Aviation Innovation Conference for Asia Pacific (AICAP) 2027.
 
-**Code availability:** The source code is not publicly available at this time. We plan to release the implementation in this repository upon acceptance of the paper.
+**Code and data:** The training code and the scenes are in [`code/`](code/).
 
 <p align="center">
   <img src="assets/teaser.gif" width="100%" alt="ScanDreamer flies through a 16-room building while its scan-memory map grows">
@@ -64,14 +64,23 @@ All agents fly the same 1560 test episodes in NVIDIA Isaac Sim, drawn from five 
 </p>
 <p align="center"><sub>The flight from the top of this page, seen from above in real time. Left: the scan-memory map M<sub>t</sub>, colored by the cost-to-go T<sub>t</sub>, and the steepest descent of T<sub>t</sub> (dashed), which turns toward another door whenever a newly mapped wall closes the route. Right: the ground truth.</sub></p>
 
+## Training
+
+Install and train as described in [`code/README.md`](code/README.md). [`code/ScanDreamer_scenes.zip`](code/ScanDreamer_scenes.zip) holds the 24,000 training scenes and 2,900 test scenes, including the 1560 above. Pretrained weights and evaluation code are not included.
+
+## License
+
+The code and the scenes are under the [MIT license](code/LICENSE).
+
 ## Citation
 
 ```bibtex
-@misc{gao2026scandreamer,
-  title  = {{ScanDreamer}: A Map-Grounded World Model for Quadrotor Navigation},
-  author = {Gao, Yunyi and Shi, Yixing and Liu, Yize and Tran, Hai-Duong and Nguyen, Nhat-Hoang P. and
-            Wang, Shuai and Deng, Yi and Liu, Shengming and Goh, Sim Kuan and Pham, Duc-Thinh and Alam, Sameer},
-  year   = {2026},
-  note   = {Submitted to AICAP 2027}
+@inproceedings{gao2027scandreamer,
+  title     = {{ScanDreamer}: A Map-Grounded World Model for Quadrotor Navigation},
+  author    = {Gao, Yunyi and Shi, Yixing and Liu, Yize and Tran, Hai-Duong and Nguyen, Nhat-Hoang P. and
+               Wang, Shuai and Deng, Yi and Liu, Shengming and Goh, Sim Kuan and Pham, Duc-Thinh and Alam, Sameer},
+  booktitle = {Aviation Innovation Conference for Asia Pacific (AICAP)},
+  year      = {2027},
+  note      = {To appear; arXiv:2611.11605}
 }
 ```
