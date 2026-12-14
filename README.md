@@ -66,7 +66,8 @@ All agents fly the same 1560 test episodes in NVIDIA Isaac Sim, drawn from five 
 
 ## Training
 
-Install and train as described in [`code/README.md`](code/README.md). [`code/ScanDreamer_scenes.zip`](code/ScanDreamer_scenes.zip) holds the 24,000 training scenes and 2,900 test scenes, including the 1560 above. Pretrained weights and evaluation code are not included.
+Install and train as described in [`code/README.md`](code/README.md). [`code/ScanDreamer_scenes.zip`](code/ScanDreamer_scenes.zip) holds the 24,000 training scenes and 2,900 test scenes, including the 1560 above.
+Pretrained weights and evaluation code are not included.
 
 ## License
 
